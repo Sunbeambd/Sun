@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sunbeam Associates",
+  "description": "Corporate medical equipment importer, supplier, distributor, and biomedical service provider website with a built-in CMS admin dashboard and downloadable WordPress theme package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
